@@ -1,0 +1,98 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background:linear-gradient(rgb(237, 78, 78),rgb(45, 45, 174));
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.game-container {
+    font-size: 30px;
+    background: #000000;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 450px;
+    text-align: center;
+}
+
+h2 {
+    margin-top: 0;
+    color: #ebf52d;
+}
+#game-status {
+    font-size: 1.1rem;
+    color: #ebf52d;
+    margin-bottom: 20px;
+    font-weight: 500;
+}
+.input-area {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+    justify-content: center;
+}
+
+#user-input {
+    padding: 10px 15px;
+    font-size: 1rem;
+    border: 2px solid #bdc3c7;
+    border-radius: 5px;
+    outline: none;
+    flex-grow: 1;
+    transition: border-color 0.2s;
+}
+
+#user-input:focus {
+    border-color: #3498db;
+}
+
+#replay-btn {
+    padding: 10px 20px;
+    font-size: 1rem;
+    background-color: #2ecc71;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.2s;
+}
+
+#replay-btn:hover {
+    background-color: #27ae60;
+}
+
+.hidden {
+    display: none !important;
+}
+
+.log-container {
+    text-align: left;
+    border-top: 1px solid #ecf0f1;
+    padding-top: 15px;
+}
+
+.log-container h3 {
+    margin: 0 0 10px 0;
+    font-size: 0.9rem;
+    color: #ebf52d;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+#log {
+    white-space: pre-line;
+    background: #f8f9fa;
+    padding: 12px;
+    border-radius: 5px;
+    height: 150px;
+    overflow-y: auto;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 17px;
+    border: 1px solid #e9ecef;
+}
